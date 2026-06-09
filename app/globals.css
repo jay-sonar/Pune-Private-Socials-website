@@ -1,0 +1,9 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; }
+body { background: #05030a; color: #fff; }
+.bg-grid { background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 42px 42px; }
+.glass { border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.06); backdrop-filter: blur(18px); }
+.input { width: 100%; border-radius: .75rem; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); padding: .8rem 1rem; color: white; outline: none; }
+.input:focus { border-color: rgba(255,63,180,.65); box-shadow: 0 0 0 3px rgba(255,63,180,.12); }

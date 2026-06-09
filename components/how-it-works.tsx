@@ -1,0 +1,2 @@
+﻿const steps = ["Submit your profile", "We verify basic details", "Request invite for a party", "Host approves your entry", "Exact location is shared privately"];
+export function HowItWorks() { return <div className="grid gap-4 md:grid-cols-5">{steps.map((step, i) => <div className="glass rounded-2xl p-5" key={step}><div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-neon/20 text-neon">{i + 1}</div><p className="font-medium">{step}</p></div>)}</div>; }
