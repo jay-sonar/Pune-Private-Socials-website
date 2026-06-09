@@ -2,8 +2,8 @@
 import bcrypt from "bcryptjs";
 const prisma = new PrismaClient();
 async function main() {
-  const password = await bcrypt.hash("Admin@12345", 12);
-  const admin = await prisma.user.upsert({ where: { email: "admin@punesocials.com" }, update: {}, create: { name: "Pune Socials Admin", email: "admin@punesocials.com", password, phone: "9999999999", age: 25, gender: "Not specified", instagram: "puneprivatesocials", area: "Koregaon Park", occupation: "Working", role: Role.ADMIN, isVerified: true } });
+  const password = await bcrypt.hash("AdminJoy@12345", 12);
+  const admin = await prisma.user.upsert({ where: { email: "admin@punesocials.com" }, update: {}, create: { name: "Pune Socials Admin", email: "admin@punesocials.com", password, phone: "9999999999", age: 25, gender: "Not specified", instagram: "@puneprivatesocials", area: "Koregaon Park", occupation: "Working", role: Role.ADMIN, isVerified: true } });
   const events = [
     ["seed-event-1", "Saturday House Social", "Baner", "Bollywood + Chill", "Invite Only", 25, 499, "A curated living-room social with music, conversation, and verified Pune guests."],
     ["seed-event-2", "Rooftop Weekend Party", "Viman Nagar", "Music + Games + Networking", "Verified Guests Only", 30, 699, "A premium rooftop evening for friendly introductions, games, and weekend music."],
